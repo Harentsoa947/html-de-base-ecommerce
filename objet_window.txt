@@ -1,0 +1,11 @@
+1/. 
+En JavaScript, window représente la fenêtre du navigateur Web dans laquelle s'affiche votre page Internet.C'est l'objet suprême du JavaScript côté client : tout ce qui s'exécute dans votre navigateur vit à l'intérieur de cet objet.
+
+BOM (browser object model)
+Utiliser beaucoup d'objet créer par JavaScript de base
+
+exemple de méthode avec l'objet window:
+    window.scrollY   (animation scroll)
+    
+    
+animation JavaScript, essayer d'utiliser l'objet window

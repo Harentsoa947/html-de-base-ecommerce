@@ -1,0 +1,21 @@
+class pour l'animation du text : 
+    zoomInLeft - flipInX - zoomInRight
+
+Featured section
+    hover : class overlay
+
+
+css qui prend tous le page
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #fff;
+    z-index: 999999;
+}
+
+
+plugin(ou extension) owl très utile pour animation d'image
+    se pose à 100% sur jQuery

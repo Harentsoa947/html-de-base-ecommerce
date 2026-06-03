@@ -1,0 +1,21 @@
+IEFE : Immediately Invoked Function Expression (JavaScript)
+    (function($){ 
+
+    })(jQuery);
+
+    ---> chaque $ dans le fonction dit que on utilise jQuery
+
+IEFE : Une IIFE est une fonction JavaScript qui s'exécute automatiquement et immédiatement après avoir été définie
+
+JS -> jQuery
+    document.querySelector() ou  document.querySelectorAll()
+        ---->
+    $(...)  . pour class et # pour id
+
+
+mainDocument.ready(function(){ ... }) 
+----> Ce code s'exécute dès que l'arbre HTML est chargé et lisible par le script, sans attendre le téléchargement des images lourdes.
+
+
+mainWindow.on('load', function() { ... })
+----> Ce code attend que toute la page soit complètement chargée (images, vidéos, feuilles de style incluses).

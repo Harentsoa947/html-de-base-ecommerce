@@ -1,0 +1,22 @@
+owl repose 100% à jQuery
+1. Option de base : loop, autoplay, margin, dots
+
+    loop : true
+        Le carrousel tourne en boucle infinie. Arrivé au dernier produit, si l'utilisateur continue de défiler, le premier produit réapparaît sans coupure.
+
+    autoplay: true
+        Les produits défilent tout seuls automatiquement, sans que l'utilisateur ait besoin de cliquer.
+
+    margin: 15 
+        Ajoute un espace de 15 pixels entre chaque carte de produit pour qu'elles ne soient pas collées les unes aux autres.
+
+    dots: false 
+        Désactive les petits points de navigation (les puces) que l'on voit souvent sous les sliders.
+
+
+2. affichage et navigation
+    animateIn: true 
+        Active une transition visuelle animée lorsque les nouveaux éléments apparaissent à l'écran.
+
+    responsiveClass: true 
+        Permet à Owl Carousel d'ajouter des classes CSS spécifiques selon la taille de l'écran (très utile pour adapter les styles de manière responsive).
